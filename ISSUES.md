@@ -41,6 +41,9 @@ El cambio ocurre 3 segundos después del mensaje entrante y 6 segundos **antes**
 
 En Chatwoot, el Agent Bot **solo recibe el webhook cuando la conversación está en `pending`**. Cuando el status pasa a `open`, los mensajes se rutean a agentes humanos y el bot queda excluido del flujo. Por eso el primer mensaje funciona (llega mientras está en `pending`) pero los siguientes son ignorados por el bot.
 
+Se ha reportado el mismo error varias veces en una version de chatwoot: 
+https://github.com/chatwoot/chatwoot/issues/12754
+
 El cambio automático de status es causado por una de estas dos configuraciones en Chatwoot:
 
 **A) Automation rule** (`Settings → Automation`)
