@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Wrangler
+.wrangler/
+dist/
+
+# Local secrets (never commit)
+.dev.vars
+
+# TypeScript build output
+*.js.map

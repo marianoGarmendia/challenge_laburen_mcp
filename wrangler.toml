@@ -1,0 +1,16 @@
+name               = "laburen-mcp-server"
+main               = "src/index.ts"
+compatibility_date = "2025-04-01"
+workers_dev        = true
+preview_urls       = false
+
+# Required so the MCP SDK and Supabase client can use Node.js built-ins
+# (crypto, Buffer, streams, etc.) inside the Workers runtime.
+compatibility_flags = ["nodejs_compat"]
+
+# Secrets — set via CLI, never hardcode aquí:
+#   wrangler secret put SUPABASE_URL
+#   wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+#   wrangler secret put CHATWOOT_BASE_URL
+#   wrangler secret put CHATWOOT_API_TOKEN
+#   wrangler secret put CHATWOOT_ACCOUNT_ID
